@@ -7,7 +7,7 @@
 
 ---
 
-# OKR
+## OKR
 
 Our company, Gone24, is a security company focused on creating a secure way for users to be able to message each other without the worry of their data being leaked or stolen. The way our company accomplishes this goal is by creating an app that deletes any messages sent after 24 hours. Even in the worst case scenario of your phone being stolen or a data breach, your data will be impossible to steal as it will be deleted without a trace. The identity of users communicating with each other will also be anonymized.
 
